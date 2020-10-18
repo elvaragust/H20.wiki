@@ -16,7 +16,7 @@
 ###  {
   ###  radio.begin();
   
-##  //set the address
+###  //set the address
   ###  radio.openWritingPipe(address);
   
   ###  //Set module as transmitter
