@@ -8,5 +8,7 @@
 
   ## 2. Hvenær og afhverju getur það verið gagnlegt að tengja Arduino og Raspberry Pi saman?
   ### arduino er með lélegt user interface og lítið proccesing power en það er betra með öðrum hlutum eins og skynjara og myndavélar þannig þú getur notað arduino til að tengjast við hardwear en notað svo rasberry pi til að processa og kannski nota web server til að live streama t.d
-# 3.2
+# 3.2 
+### i þessu verkefni fokkaðist eithvað upp og get bara ekki fengið þetta til að virka en herna er error kóðinn sme eg var að fá 
+### [her er mynd af error koðanum](https://imgur.com/QYd5mcj) og herna er mynd af kóðanum sjálfum [hér ](https://imgur.com/AryHzIr)
 # 3.9  þegar eg gerði verkefnið upp i skola þa sa eg ekki að það atti ad vera nafnid mitt en eg er með það i kóða geymslunni minni [her er linkur af vekefninu](https://www.youtube.com/watch?v=zHZpNaFmC94&ab_channel=Kelvar)
