@@ -1,1 +1,1 @@
-gedgrdg
+kóðinn er i pages bar yfir öll dæmin í verkefni 4
