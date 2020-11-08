@@ -1,4 +1,6 @@
-``# 1. dæmi
+Dæmi 1
+
+```
 import time
 
 import board
@@ -32,4 +34,4 @@ except RequestError:
       aio.send(digital.key, button_current)
       
       time.sleep(1)
-``
+```
