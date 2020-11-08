@@ -8,8 +8,8 @@ import digitalio
 
 from Adafruit_Io import Client, feed, RequestError
 
-ADAFRUIT_IO_KEY = '
-ADAFRUIT_IO_USERNAME = '
+ADAFRUIT_IO_KEY = 'aio_HEDX19DpcPC93jdnO54uzHJx0ZHK'
+ADAFRUIT_IO_USERNAME = 'elvaragust'
 
 aio = Client(ADAFRUIT_IO_USERNAME, ADAFRUIT_IO_KEY)
 
